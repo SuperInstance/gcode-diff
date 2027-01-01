@@ -31,7 +31,7 @@ checksum = "436311878481ead219168808b9553f9f3669f19e6580735b86eb4946724070fc"
 
 [[package]]
 name = "gcode-diff"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "camel-codec",
  "camel-exact 0.2.0",

@@ -1,0 +1,10 @@
+/home/proart/tmp/meta-gcode-diff/target/debug/deps/continued_fractions-15cf763a7175413e.d: /home/proart/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/continued-fractions-0.1.2/src/lib.rs /home/proart/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/continued-fractions-0.1.2/src/approx.rs /home/proart/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/continued-fractions-0.1.2/src/cf.rs /home/proart/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/continued-fractions-0.1.2/src/dyadic.rs /home/proart/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/continued-fractions-0.1.2/src/rational.rs /home/proart/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/continued-fractions-0.1.2/src/stern_brocot.rs
+
+/home/proart/tmp/meta-gcode-diff/target/debug/deps/libcontinued_fractions-15cf763a7175413e.rmeta: /home/proart/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/continued-fractions-0.1.2/src/lib.rs /home/proart/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/continued-fractions-0.1.2/src/approx.rs /home/proart/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/continued-fractions-0.1.2/src/cf.rs /home/proart/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/continued-fractions-0.1.2/src/dyadic.rs /home/proart/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/continued-fractions-0.1.2/src/rational.rs /home/proart/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/continued-fractions-0.1.2/src/stern_brocot.rs
+
+/home/proart/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/continued-fractions-0.1.2/src/lib.rs:
+/home/proart/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/continued-fractions-0.1.2/src/approx.rs:
+/home/proart/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/continued-fractions-0.1.2/src/cf.rs:
+/home/proart/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/continued-fractions-0.1.2/src/dyadic.rs:
+/home/proart/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/continued-fractions-0.1.2/src/rational.rs:
+/home/proart/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/continued-fractions-0.1.2/src/stern_brocot.rs:
