@@ -1,0 +1,88 @@
+ROOTGATE gcode-diff msrv=1.70.0 feat=none src=/home/proart/tmp/wt-grok8-gcode/breakthroughs/rnd/gcode-diff
+--- prereg sidecars
+PRE-REGISTRATION-v1.md: OK
+PRE-REGISTRATION.md: OK
+--- prereg md hashes
+ee1724e16f4e605720519879e0f69e75f5d331fd50011390742d0ad811db26d3  PRE-REGISTRATION-v1.md
+c6cf9b5fe9a672f38f78587ae57c0e0a57a329090cf31081b5b7664876eadabd  PRE-REGISTRATION.md
+=== stable_test
+   Compiling camel-exact v0.1.2
+   Compiling continued-fractions v0.1.2
+   Compiling camel-codec v0.1.3
+   Compiling camel-exact v0.2.0
+   Compiling gcode-diff v0.1.0 (/home/proart/tmp/rootgate/gcode-diff)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.05s
+     Running unittests src/lib.rs (target/debug/deps/gcode_diff-4bf6d0e840f4e80c)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/kills.rs (target/debug/deps/kills-64c2dd70c0342bf0)
+
+running 8 tests
+test k2_planted_edit_propagates_to_arc_centre ... ok
+test k4_malformed_line_refused ... ok
+test k1_identical_programs_empty_diff ... ok
+test k3_rerun_byte_identical ... ok
+test k7_numeric_ij_edit_moves_centre ... ok
+test k6_equivalent_ij_rewrite_does_not_move_centre ... ok
+test sha256_empty_vector ... ok
+test k5_modal_rewrite_empty_diff ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests gcode_diff
+
+running 1 test
+test src/lib.rs - (line 16) ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.99s
+
+stable_test_EXIT=0
+=== msrv_test
+   Compiling camel-exact v0.1.2
+   Compiling continued-fractions v0.1.2
+   Compiling camel-codec v0.1.3
+   Compiling camel-exact v0.2.0
+   Compiling gcode-diff v0.1.0 (/home/proart/tmp/rootgate/gcode-diff)
+    Finished test [unoptimized + debuginfo] target(s) in 6.56s
+     Running unittests src/lib.rs (target/debug/deps/gcode_diff-246f2e0f1bb828f8)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/kills.rs (target/debug/deps/kills-82fa3214ee379e39)
+
+running 8 tests
+test k2_planted_edit_propagates_to_arc_centre ... ok
+test k3_rerun_byte_identical ... ok
+test k4_malformed_line_refused ... ok
+test k5_modal_rewrite_empty_diff ... ok
+test k1_identical_programs_empty_diff ... ok
+test k6_equivalent_ij_rewrite_does_not_move_centre ... ok
+test sha256_empty_vector ... ok
+test k7_numeric_ij_edit_moves_centre ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests gcode-diff
+
+running 1 test
+test src/lib.rs - (line 16) ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.04s
+
+msrv_test_EXIT=0
+=== clippy1101
+    Checking camel-exact v0.1.2
+    Checking camel-exact v0.2.0
+    Checking camel-codec v0.1.3
+    Checking continued-fractions v0.1.2
+    Checking gcode-diff v0.1.0 (/home/proart/tmp/rootgate/gcode-diff)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.14s
+clippy1101_EXIT=0
+=== fmt
+fmt_EXIT=0
+SUMMARY gcode-diff feat=none stable=0 msrv=0 clippy=0 fmt=0 prereg=0
